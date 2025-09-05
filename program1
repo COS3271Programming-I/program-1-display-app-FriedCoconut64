@@ -1,0 +1,11 @@
+package myMain;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		System.out.println("\tNothing will work,\n");
+		System.out.format("%30s","Unless you do.");
+
+	}
+
+}
